@@ -1,7 +1,7 @@
 # https://curl.se
 
-SRC_NAME = curl-8.23.0
-SRC_URL = https://github.com/curl/curl/releases/download/curl-8_23_0/$(SRC_NAME).tar.xz
+SRC_NAME = curl-8.24.0
+SRC_URL = https://github.com/curl/curl/releases/download/curl-8_24_0/$(SRC_NAME).tar.xz
 
 ifeq ($(shell LC_ALL=C [ $(SSL_VER) '<' 3.0 ] && echo 1), 1)
 SRC_NAME = curl-8.17.0
@@ -9,7 +9,7 @@ SRC_URL = https://github.com/curl/curl/releases/download/curl-8_17_0/$(SRC_NAME)
 endif
 
 ifeq ($(SRC_NAME),curl-8.17.0)
-EXTRA_CONFIG_FLAGS = --disable-smb
+EXTRA_CONFIG_FLAGS = --disable-smb --disable-ntlm
 endif
 
 QUIC = --without-nghttp3 --without-ngtcp2
@@ -80,7 +80,6 @@ configure:
 		--disable-mqtt \
 		--disable-alt-svc \
 		--disable-hsts \
-		--disable-ntlm \
 		--disable-docs \
 		--without-brotli \
 		--without-gnutls \
