@@ -1,4 +1,4 @@
-# https://github.com/aarond10
+# https://github.com/aarond10/https_dns_proxy
 
 SRC_VER = f654e55
 SRC_NAME = https_dns_proxy-$(SRC_VER)
