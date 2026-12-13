@@ -8,7 +8,6 @@ all: download_test extract_test
 	$(MAKE) -j$(HOST_NCPU) -C $(SRC_NAME) \
 		HOST_CC="$(HOSTCC) -m32 $(CFLAGS)" \
 		CROSS="$(CROSS_COMPILE)" \
-		DPREFIX=/ \
 		PREFIX=/ \
 		TARGET_SYS=Linux \
 		BUILDMODE=static
@@ -33,8 +32,7 @@ clean:
 install:
 	$(MAKE) -C $(SRC_NAME) install \
 		TARGET_SYS=Linux \
-		DPREFIX=$(STAGEDIR) \
-		PREFIX=$(STAGEDIR) \
+		PREFIX=/ \
 		DESTDIR=$(STAGEDIR);
 
 romfs:
