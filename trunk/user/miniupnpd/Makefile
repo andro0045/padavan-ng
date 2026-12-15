@@ -1,6 +1,6 @@
 # http://miniupnp.free.fr
 
-SRC_NAME = miniupnpd-2.3.12
+SRC_NAME = miniupnpd-2.3.13
 SRC_URL = http://miniupnp.free.fr/files/$(SRC_NAME).tar.gz
 CFLAGS += -D'arc4random_uniform(x)=(rand()%(x))'
 
