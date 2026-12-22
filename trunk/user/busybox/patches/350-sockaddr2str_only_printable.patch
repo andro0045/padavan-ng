@@ -29,4 +29,5 @@ Signed-off-by: Ariadne Conill <ariadne@dereferenced.org>
 +		return xasprintf("%s:%s", printable_string(host), serv);
  	/*return xstrdup(host);*/
  }
+ 
 --
